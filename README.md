@@ -1,6 +1,7 @@
+![Rosetta Code Interface](assets/Rosetta_Code.png)
+
 # Rosetta Code
 *Seamlessly translate code between programming languages.*
-![Rosetta Code Interface](assets/Rosetta_Code.png)
 
 ## 🚀 Problem It Solves
 Manually translating code from one programming language to another can be time-consuming, tedious, and prone to syntax errors. Rosetta Code leverages the power of AI to automate code conversion, instantly translating logic, structure, and syntax from your source language into the desired language. This accelerates the process of migrating projects or learning a new language through familiar concepts.
